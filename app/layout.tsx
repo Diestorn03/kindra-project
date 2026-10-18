@@ -7,8 +7,8 @@ const work = Work_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], vari
 const jet = JetBrains_Mono({ subsets: ['latin'], weight: ['500'], variable: '--font-jet', display: 'swap' });
 
 export const metadata: Metadata = {
-  title: { default: 'Kindra Project', template: '%s · Kindra Project' },
-  description: 'Briefings y portafolio de Kindra Project.',
+  title: { default: 'Kindra Project · Diseño y desarrollo web', template: '%s · Kindra Project' },
+  description: 'Diseñamos y desarrollamos sitios web a la medida, rápidos y en español o inglés. Cotización tras un briefing corto, sin compromiso.',
   icons: { icon: '/icono.svg' },
 };
 

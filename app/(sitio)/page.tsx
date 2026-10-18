@@ -8,14 +8,13 @@ export const dynamic = 'force-dynamic';
 
 export default async function Inicio() {
   const proyectos = (await db.listarProyectos(true)).slice(0, 3);
-  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP || '';
+  const whatsapp = process.env.NEXT_PUBLIC_WHATSAPP || '584246324587';
   return (
     <main>
       <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
         <Logo tam="sm" />
         <nav className="flex items-center gap-5 text-[14px] font-semibold">
           <Link href="/portafolio" className="hover:text-acento">Portafolio</Link>
-          <Link href="/panel" className="hover:text-acento">Briefing</Link>
           {whatsapp && <a href={`https://wa.me/${whatsapp}`} className="btn px-5 py-2.5 text-[13px]">Escríbenos</a>}
         </nav>
       </header>
@@ -66,7 +65,7 @@ export default async function Inicio() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-8 text-[13px] text-gris">
           <Logo tam="sm" />
           <span>© {new Date().getFullYear()} Kindra Project</span>
-          <Link href="/entrar" className="hover:text-acento">Acceso del equipo</Link>
+          <a href={`https://wa.me/${whatsapp}`} className="hover:text-acento">WhatsApp +58 424 632 4587</a>
         </div>
       </footer>
     </main>

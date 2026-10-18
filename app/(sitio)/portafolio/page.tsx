@@ -12,7 +12,7 @@ export default async function Portafolio() {
   return (
     <main className="min-h-dvh px-6 py-8">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-12 flex items-center justify-between"><Logo tam="sm" /><nav className="flex gap-5 text-[14px] font-semibold"><Link href="/" className="hover:text-acento">Inicio</Link><Link href="/panel" className="hover:text-acento">Briefing</Link></nav></div>
+        <div className="mb-12 flex items-center justify-between"><Logo tam="sm" /><nav className="flex gap-5 text-[14px] font-semibold"><Link href="/" className="hover:text-acento">Inicio</Link><a href="https://wa.me/584246324587" className="hover:text-acento">Escríbenos</a></nav></div>
         <Aparecer><p className="etiqueta mb-3">Portafolio</p><h1 className="titulo text-5xl sm:text-6xl">Lo que hemos construido</h1></Aparecer>
         {proyectos.length === 0 ? (
           <p className="mt-8 text-gris">Pronto habrá proyectos aquí.</p>
